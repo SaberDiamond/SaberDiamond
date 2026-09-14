@@ -2,8 +2,6 @@
 
 ### A passionate CS student at UC Santa Cruz, interested in Cybersecurity & Automation (AI and Robotics)
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=SaberDiamond&label=Profile views&color=0e75b6&style=flat" alt="SaberDiamond" /> </p>
-
 - 🔭 I'm currently working on **a Download Security Agent and an Email Security Analyzer to further explore my interest in Cybersecurity.**
 
 - 🌱 I'm currently learning **Cloud Computing/Securiy & AI/ML**
