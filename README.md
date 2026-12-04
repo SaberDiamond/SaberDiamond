@@ -89,16 +89,6 @@ My interests span software engineering, AI/ML, cybersecurity, and product develo
 - Dataiku Core Designer (2025)
 - 2nd place, UCSC PMC × PostHog Product Case Competition (2026)
 
-## GitHub activity
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SaberDiamond&bg_color=0D1117&color=7DD3FC&line=38BDF8&point=E2E8F0&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" />
-
-</div>
-
-[View my full GitHub contribution history](https://github.com/SaberDiamond)
-
 ---
 
 <div align="center">
