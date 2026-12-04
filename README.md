@@ -2,9 +2,9 @@
 
 # Hi, I'm Dhanush Rao 👋
 
-**Computer Science @ UC Santa Cruz | Software Engineering · Applied AI · Cybersecurity**
+**Computer Science @ UC Santa Cruz | Software Engineering · Product Management · AI/ML · Cybersecurity**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1400&color=38BDF8&center=true&vCenter=true&width=600&height=45&lines=Turning+ideas+into+working+prototypes;Exploring+AI%2C+systems+and+security;Building+with+curiosity+and+purpose" alt="Turning ideas into working prototypes; exploring AI, systems and security; building with curiosity and purpose" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1400&color=38BDF8&center=true&vCenter=true&width=600&height=45&lines=Turning+ideas+into+working+prototypes;Exploring+engineering+and+product+strategy;Building+with+curiosity+and+purpose" alt="Turning ideas into working prototypes; exploring engineering and product strategy; building with curiosity and purpose" />
 
 <a href="https://www.linkedin.com/in/dhanushrao1/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 <a href="https://github.com/SaberDiamond?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub projects" /></a>
@@ -21,10 +21,10 @@
 
 I'm a third-year Computer Science student at the University of California, Santa Cruz. I enjoy taking an idea from a rough concept to a working prototype, experimenting with different approaches, and learning what makes a system useful in practice.
 
-My interests span software engineering, AI/ML, cybersecurity, and product development. I'm particularly interested in building tools that solve real problems and in understanding the engineering and product decisions behind them.
+I'm equally interested in software engineering and product management, with a strong curiosity for AI/ML and cybersecurity. I enjoy both building technical solutions and figuring out what to build, why it matters to users, and how to prioritize the right features.
 
 - Currently studying systems design and machine learning.
-- Interested in software engineering, forward deployed engineering, cybersecurity, and technical product roles.
+- Seeking Summer 2027 internships in Software Engineering (SWE) and Product Management (PM), with additional interests in Forward Deployed Engineering, AI/ML, and Cybersecurity.
 - Outside of coding, I enjoy video editing, game development, and experimenting with creative technology.
 
 ## Featured projects
